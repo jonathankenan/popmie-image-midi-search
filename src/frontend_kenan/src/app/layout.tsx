@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import SideBar from "../components/sidebar";
-import Home from "./page";
-import TopBar from "../components/topbar";
 import Page from "./page";
+import HasilBar from "@/components/hasilbar";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -35,8 +34,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} ${futura.variable} antialiased`}>
-          <TopBar></TopBar>
-          <SideBar></SideBar>
+        <HasilBar></HasilBar>
+          <SideBar></SideBar> 
           <Page></Page>
         {children}
       
