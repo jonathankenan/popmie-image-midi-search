@@ -54,3 +54,11 @@ body {
   flex-grow: 1; /* Konten mengambil sisa ruang */
   padding: 20px;
 }
+
+body {
+  background-image: url('/light.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

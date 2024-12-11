@@ -25,6 +25,24 @@ const futura = localFont({
   weight: "100 900",
 })
 
+const archivoblack = localFont({
+  src: "./fonts/ArchivoBlack-Regular.ttf",
+  variable: "--font-futura",
+  weight: "100 900",
+})
+
+const livvic = localFont({
+  src: "./fonts/Livvic-ExtraLight.ttf",
+  variable: "--font-livvic",
+  weight: "100 900",
+})
+
+const livvicreg = localFont({
+  src: "./fonts/Livvic-Regular.ttf",
+  variable: "--font-livvicreg",
+  weight: "100 900",
+})
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -35,7 +53,7 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} ${futura.variable} antialiased`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${futura.variable} ${archivoblack.variable} ${livvic.variable} ${livvicreg.variable}antialiased`}>
         <div className="flex">
           <SideBar onFileSelect={setSelectedFile} onZipSelect={setSelectedZip} />
           <HasilBar selectedFile={selectedFile} selectedZip={selectedZip} />

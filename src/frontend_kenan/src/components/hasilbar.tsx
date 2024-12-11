@@ -68,8 +68,8 @@ export default function HasilBar({ selectedFile, selectedZip }: HasilBarProps) {
   }, [selectedZip]);
 
   return (
-    <nav className="fixed right-0 top-0 z-50 h-screen w-4/5 bg-black bg-opacity-50 flex flex-col justify-start items-left">
-      <h1 className="text-white text-6xl font-[family-name:var(--font-futura)]">Isi hasil</h1>
+    <nav className="fixed right-0 top-0 z-50 h-screen w-4/5 bg-black bg-transparent flex flex-col justify-start items-left">
+      <h1 className="text-white text-center text-6xl font-[family-name:var(--font-livvicreg)]">Isi hasil</h1>
       {isLoading ? (
         <p className="text-white">Loading...</p>
       ) : (
@@ -93,7 +93,7 @@ export default function HasilBar({ selectedFile, selectedZip }: HasilBarProps) {
         </div>
       )}
       {similarImages.length === 0 && !isLoading && (
-        <p className="text-center text-gray-600 mt-8 text-lg">
+        <p className="text-center text-white-600 mt-8 text-lg ">
           Tidak ada gambar mirip yang ditemukan.
         </p>
       )}
